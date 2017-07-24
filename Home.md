@@ -11,7 +11,7 @@ I/O Stream
 <li>
 System architecture
 <ul>
-<li>File <-> ServerManager <-> Server <=> Client <-> ClientManager</li>
+<li>File - ServerManager - Server - Client - ClientManager</li>
 <li>ServerManager, Client Manager are inheriting on class called AirportManager</li>
 <li>what user sees is ClientUI</li>
 </ul></li>
