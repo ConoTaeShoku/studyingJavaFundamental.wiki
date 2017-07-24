@@ -1,4 +1,4 @@
-Welcome to the studyingJavaFundamental wiki!<br><br><br>
+Welcome to the studyingJavaFundamental wiki!<br><br>
 
 <ol>
 <li>
